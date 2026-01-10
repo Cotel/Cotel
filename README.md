@@ -1,16 +1,16 @@
-## Hi, I'm Miguel 👋
+### Hi, I'm Miguel 👋
 
 🎮 Founding Eng. Frontend & Mobile @ [Tacter](https://tacter.com)
 
-👨🏼‍💼 [LinkedIn](https://www.linkedin.com/in/miguel-coleto-mu%C3%B1oz)
+👨🏼‍💼 [LinkedIn](https://www.linkedin.com/in/miguel-coleto-mu%C3%B1oz)<br>
 🌍 [cotel.github.io](https://cotel.github.io/)
 
 #### Previously seen on
 
-👕 Mobile Senior Eng @ [Jeff](https://mymrjeff.com/)
-🤳 Android Mid Eng @ [Camilion](https://www.camillion.app/)
-🎵 Fullstack & iOS @ Pleasound
-🍽️ Fullstack @ COME
+👕 Mobile Senior Eng @ [Jeff](https://mymrjeff.com/)<br>
+🤳 Android Mid Eng @ [Camilion](https://www.camillion.app/)<br>
+🎵 Fullstack & iOS @ Pleasound<br>
+🍽️ Fullstack @ COME<br>
 ⚓ Frontend Internship @ [Infoport](https://www.infoport.es/)
 
 <!--
