@@ -2,7 +2,7 @@
 
 🎮 Founding Eng. Frontend & Mobile @ [Tacter](https://tacter.com)
 
-👨🏼‍💼 [LinkedIn](https://www.linkedin.com/in/miguel-coleto-mu%C3%B1oz)<br>
+👨🏼‍💼 [LinkedIn](www.linkedin.com/in/miguel-coleto-muñoz-057210122)<br>
 🌍 [cotel.github.io](https://cotel.github.io/)
 
 #### Previously seen on
