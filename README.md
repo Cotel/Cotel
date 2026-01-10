@@ -1,4 +1,17 @@
-## Hi there 👋
+## Hi, I'm Miguel 👋
+
+🎮 Founding Eng. Frontend & Mobile @ [Tacter](https://tacter.com)
+
+👨🏼‍💼 [LinkedIn](https://www.linkedin.com/in/miguel-coleto-mu%C3%B1oz)
+🌍 [cotel.github.io](https://cotel.github.io/)
+
+#### Previously seen on
+
+👕 Mobile Senior Eng @ [Jeff](https://mymrjeff.com/)
+🤳 Android Mid Eng @ [Camilion](https://www.camillion.app/)
+🎵 Fullstack & iOS @ Pleasound
+🍽️ Fullstack @ COME
+⚓ Frontend Internship @ [Infoport](https://www.infoport.es/)
 
 <!--
 **Cotel/Cotel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
