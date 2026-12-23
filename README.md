@@ -1,12 +1,13 @@
 ### Hi, I'm Miguel 👋
 
-🎮 Founding Eng. Frontend & Mobile @ [Tacter](https://tacter.com)
+⚡Staff Eng. @ [Shakers](https://www.shakersworks.com/)
 
 👨🏼‍💼 [LinkedIn](https://www.linkedin.com/in/miguel-coleto-muñoz-057210122)<br>
 🌍 [cotel.github.io](https://cotel.github.io/)
 
 #### Previously seen on
 
+🎮 Founding Eng. Frontend & Mobile @ [Tacter](https://tacter.com)
 👕 Mobile Senior Eng @ [Jeff](https://mymrjeff.com/)<br>
 🤳 Android Mid Eng @ [Camilion](https://www.camillion.app/)<br>
 🎵 Fullstack & iOS @ Pleasound<br>
