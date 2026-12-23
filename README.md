@@ -7,7 +7,7 @@
 
 #### Previously seen on
 
-🎮 Founding Eng. Frontend & Mobile @ [Tacter](https://tacter.com)
+🎮 Founding Eng. Frontend & Mobile @ [Tacter](https://tacter.com)<br>
 👕 Mobile Senior Eng @ [Jeff](https://mymrjeff.com/)<br>
 🤳 Android Mid Eng @ [Camilion](https://www.camillion.app/)<br>
 🎵 Fullstack & iOS @ Pleasound<br>
